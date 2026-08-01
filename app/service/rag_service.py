@@ -90,3 +90,5 @@ Réponse :"""
             return "Aucun document sélectionné."
             
         return self.rag_chain.invoke({"question": question})
+
+rag_services = RagServices()
