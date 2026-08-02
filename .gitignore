@@ -10,3 +10,7 @@ __pycache__/
 # Variables d'environnement / Secrets
 .env
 
+
+# ChromaDB
+chroma.sqlite3
+chroma/
